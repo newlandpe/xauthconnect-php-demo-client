@@ -9,7 +9,7 @@ error_reporting(E_ALL);
 require 'vendor/autoload.php';
 session_start();
 
-use ChernegaSergiy\XAuthConnect\OAuth2\Client\Provider\XAuthConnect as XAuthConnectProvider;
+use Newlandpe\XAuthConnect\OAuth2\Client\Provider\XAuthConnect as XAuthConnectProvider;
 use League\OAuth2\Client\Token\AccessToken;
 
 // --- Initialize provider ---

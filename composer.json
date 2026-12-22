@@ -1,6 +1,6 @@
 {
     "require": {
-        "xauth/oauth2-xauthconnect": "^0.3.0"
+        "newlandpe/oauth2-xauthconnect": "^0.3.0"
     },
     "minimum-stability": "dev"
 }
